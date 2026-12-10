@@ -6,7 +6,7 @@ I analyzed 394,590 noncancelled departures from Chicago O’Hare (ORD) and Midwa
 ## Project Files
 - Start with the KNIME workflow (https://github.com/affulmac/Chicago-Flight-Delay-Analysis/blob/main/Maccarthy_Charles_Project_KNIME%20Workflow.knwf)
 - Download the Power BI file (https://github.com/affulmac/Chicago-Flight-Delay-Analysis/blob/main/Maccarthy_Charles_Project_Visualization%20(Power%20BI).pbix)
-- Download visualization PDF for the dashboard and findings ()
+- Download visualization PDF for the dashboard and findings (https://github.com/affulmac/Chicago-Flight-Delay-Analysis/blob/main/Maccarthy_Charles_Project_Visuals%20PDF.pdf)
 
 ## Data Source
 U.S. Bureau of Transportation Statistics (https://www.bts.gov/browse-statistical-products-and-data/bts-publications/airline-service-quality-performance-234-time?utm_source=chatgpt.com)
