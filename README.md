@@ -1,4 +1,6 @@
-## Chicago-Flight-Delay-Analysis
+## Chicago Flight Delay Analysis
+*KNIME · Power BI · Logistic Regression*
+
 Analyzed 394,590 Chicago flight departures using KNIME and Power BI.
 
 I analyzed 394,590 noncancelled departures from Chicago O’Hare (ORD) and Midway (MDW) in 2025 using data from the U.S. Bureau of Transportation Statistics. I used KNIME to prepare the data and build a logistic regression model, and Power BI to visualize delay patterns. About one in four departures left the gate at least 15 minutes late.
